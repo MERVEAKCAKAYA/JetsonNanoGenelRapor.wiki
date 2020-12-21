@@ -2,7 +2,7 @@
 
 <p>Bu raporda NVIDIA Jetson Nano Geliştirici Kitinde CUDA desteğiyle OpenCV kurulumu, nesne takip algoritmalarının çalıştırılması ve karşılaştırılması yapılacaktır.</p>
 
-<img src="https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-object-tracking/opencv_object_tracking.gif" width="400" height="500">
+<img src="https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-object-tracking/opencv_object_tracking.gif">
 <br></br>
 
 <h3><b>1. KULLANILAN DONANIMLAR</b></h3>
