@@ -2,25 +2,25 @@
 
 <p>Bu raporda NVIDIA Jetson Nano Geliştirici Kitinde CUDA desteğiyle OpenCV kurulumu, nesne takip algoritmalarının çalıştırılması ve karşılaştırılması yapılacaktır.</p>
 
-<img src="https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-object-tracking/opencv_object_tracking.gif">
+<img src="https://s3-us-west-2.amazonaws.com/static.pyimagesearch.com/opencv-object-tracking/opencv_object_tracking.gif" width="600" height="600">
 <br></br>
 
 <h3><b>1. KULLANILAN DONANIMLAR</b></h3>
 
 <li>Nvidia Jetson Nano Geliştirici Kiti</li>
 <br></br>
-<img src="https://jonlennartaasenden.files.wordpress.com/2019/11/jetson.png?w=553" width="500" height="600">
+<img src="https://jonlennartaasenden.files.wordpress.com/2019/11/jetson.png?w=553" width="400" height="400">
 <br></br>
 
 <li>Nvidia Jetson Nano Geliştirici Kiti Adaptörü</li>
 
 <br></br>
-<img src="https://cdn.openzeka.com/wp-content/uploads/2019/05/adaptor-2.jpg" width="500" height="600">
+<img src="https://cdn.openzeka.com/wp-content/uploads/2019/05/adaptor-2.jpg" width="400" height="400">
 <br></br>
 <li>Raspberry Pi 2 Kamera</li>
 
 <br></br>
-<img src="https://www.arducam.com/wp-content/uploads/2019/06/imx219_ff_ir_nano_4.jpg" width="500" height="600">
+<img src="https://www.arducam.com/wp-content/uploads/2019/06/imx219_ff_ir_nano_4.jpg" width="400" height="400">
 <br></br>
 <li>Monitör, Klavye, Mouse</li>
 
