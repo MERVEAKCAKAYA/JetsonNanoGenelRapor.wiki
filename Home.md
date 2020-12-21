@@ -9,18 +9,18 @@
 
 <li>Nvidia Jetson Nano Geliştirici Kiti</li>
 <br></br>
-<img src="https://jonlennartaasenden.files.wordpress.com/2019/11/jetson.png?w=553">
+<img src="https://jonlennartaasenden.files.wordpress.com/2019/11/jetson.png?w=553" width="500" height="600">
 <br></br>
 
 <li>Nvidia Jetson Nano Geliştirici Kiti Adaptörü</li>
 
 <br></br>
-<img src="https://cdn.openzeka.com/wp-content/uploads/2019/05/adaptor-2.jpg">
+<img src="https://cdn.openzeka.com/wp-content/uploads/2019/05/adaptor-2.jpg" width="500" height="600">
 <br></br>
 <li>Raspberry Pi 2 Kamera</li>
 
 <br></br>
-<img src="https://www.arducam.com/wp-content/uploads/2019/06/imx219_ff_ir_nano_4.jpg">
+<img src="https://www.arducam.com/wp-content/uploads/2019/06/imx219_ff_ir_nano_4.jpg" width="500" height="600">
 <br></br>
 <li>Monitör, Klavye, Mouse</li>
 
