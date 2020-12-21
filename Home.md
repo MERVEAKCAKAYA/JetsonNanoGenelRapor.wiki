@@ -263,7 +263,7 @@ if __name__ == '__main__' :
 <p><b>Adım 1 : </b>Yukarıda verilen kodu ve videoları jetson nano kartına yükleyiniz.</p>
 <p><b>Adım 2 : </b>Yüklediğiniz klasörde terminal açınız.</p>
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/terminal.png?raw=true"></img>
-
+<br></br>
 <p><b>Adım 3 : </b>Kodu çalıştırmadan önce nesne takibini kameradan mı yoksa videolar üzerinden mi yapacağınıza karar veriniz. Kararınıza göre kod içerisinde dosya yolunu değiştiriniz.<p>
 
 
@@ -275,6 +275,7 @@ python track2.py
 ```
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/kod.png?raw=true"></img>
+<br></br>
 
 <p><b>Adım 5 : </b>Açılan görüntü üzerinde takip yapılacak nesneyi mouse yardımıyla kutu içerisine alınız ve "space" tuşuna basınız. Takip başlamıştır.</p>
 
@@ -292,6 +293,8 @@ python track2.py
 
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/boosting.png?raw=true"></img>
+<br></br>
+
 
 <p><b>MIL TAKİP ALGORİTMASI : </b>Bu takip algoritması, fikir olarak  BOOSTING algoritmasına benzer. En büyük fark, nesnenin yalnızca mevcut konumunu olumlu bir örnek olarak değerlendirmek yerine, birkaç potansiyel olumlu örnek oluşturmak için mevcut konumun etrafındaki küçük bir alana bakmasıdır. Bu kötü bir fikirdir çünkü bu “olumlu” örneklerin çoğunda nesne merkezde değildir.MIL algoritması burada devreye girer. MIL'de, olumlu ve olumsuz örnekler değil, olumlu ve olumsuz "bags" belirtirsiniz. Pozitif bag'teki görüntülerin toplanması tüm olumlu örnekler değildir. Bunun yerine, pozitif çantadaki yalnızca bir görüntünün olumlu bir örnek olması gerekir. Örneğimizde, pozitif bir torba nesnenin mevcut konumuna ortalanmış yamayı ve ayrıca etrafındaki küçük bir alan yamaları içerir. İzlenen nesnenin mevcut konumu doğru olmasa bile, mevcut konumun çevresinden alınan numuneler pozitif çantaya konduğunda, bu çantanın nesnenin güzel bir şekilde ortalandığı en az bir görüntü içermesi iyi bir olasılıktır[3].</p>
 
@@ -302,6 +305,7 @@ python track2.py
 <p><b>Yapılan Uygulama Sonucu :</b> Yapılan uygulamada FPS oranı 5 civarında belirlenmiştir. Boosting algoritmasına kıyasla daha yavaştır. Takip edilen nesnenin önüne başka bir nesne geldiğinde takibi kaybetmediği gözlemlenmiştir.</p>
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/mil.png?raw=true"></img>
+<br></br>
 
 <p><b>KFC TAKİP ALGORİTMASI : </b>Bu takip algoritması,Boosting ve MIL algoritmasında sunulan fikirlere dayanmaktadır.KCF, MIL algoritmasında kullanılan çoklu pozitif numunelerin büyük örtüşen bölgelere sahip olduğu gerçeğini kullanır. Bu örtüşen veriler, izlemeyi aynı anda daha hızlı ve daha doğru hale getirmek için bu izleyici tarafından kullanılan bazı güzel matematiksel özelliklere yol açar[3].</p>
 
@@ -312,6 +316,7 @@ python track2.py
 <p><b>Yapılan Uygulama Sonucu :</b> Yapılan uygulamada FPS oranı 19 civarında belirlenmiştir. Boosting ve MIL algoritmasına kıyasla daha hızlıdır. Takip edilen nesnenin önüne başka bir nesne geldiğinde takibi kaybetmediği gözlemlenmiştir.</p>
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/kcf.png?raw=true"></img>
+<br></br>
 
 <p><b>TLD TAKİP ALGORİTMASI : </b>TLD, İzleme, öğrenme ve algılama anlamına gelir. Adından da anlaşılacağı gibi, bu izleyici uzun vadeli izleme görevini üç bileşene ayırır - (kısa vadeli) izleme, öğrenme ve algılama.Bu algoritmanın biraz etrafta atlama eğilimindedir. Örneğin, bir yayayı izliyorsanız ve olay yerinde başka yayalar varsa, bu izleyici bazen, izlemeyi planladığınızdan farklı bir yayayı geçici olarak izleyebilir. Olumlu tarafta, bu iz bir nesneyi daha büyük bir ölçekte, harekette ve kapanmada izliyor gibi görünüyor[3].</p>
 
@@ -322,6 +327,7 @@ python track2.py
 <p><b>Yapılan Uygulama Sonucu :</b> Yapılan uygulamada FPS oranı 10 civarında belirlenmiştir. KCF algoritmasına kıyasla daha yavaştır. Takip edilen nesnenin önüne başka bir nesne geldiğinde takibi kaybettiği gözlemlenmiştir.</p>
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/tld.png?raw=true"></img>
+<br></br>
 
 <p><b>MEDIANFLOW TAKİP ALGORİTMASI : </b>Dahili olarak, bu algoritma nesneyi zamanda hem ileri hem de geri yönde izler ve bu iki yörünge arasındaki tutarsızlıkları ölçer. Bu ForwardBackward hatasını en aza indirmeyi, izleme hatalarını güvenilir bir şekilde tespit etmelerini ve video dizilerinde güvenilir yörüngeleri seçmelerini sağlar.
 
@@ -334,12 +340,14 @@ Yapılan testlerde, bu izleyicinin hareket öngörülebilir ve küçük olduğun
 <p><b>Yapılan Uygulama Sonucu :</b> Yapılan uygulamada FPS oranı 58 civarında belirlenmiştir. Üstte verilen  algoritmalara kıyasla daha hızlıdır. Takip için oluşturulan çerçeve boyutu video akışı sırasında büyüdüğü için nesneyi takip etmeyi kısa sürede bırakıyor.</p>
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/medianflow.png?raw=true"></img>
+<br></br>
 
 <p><b>MOSSE TAKİP ALGORİTMASI : </b>Tek bir çerçeve kullanılarak başlatıldığında kararlı korelasyon filtreleri üreten, nesne izleme için uyarlanabilir bir korelasyon kullanır. MOSSE takip algoritması; aydınlatma, ölçek, poz ve sert olmayan deformasyonlardaki değişikliklere karşı dayanıklıdır. Ayrıca, izleyicinin nesne yeniden göründüğünde kaldığı yerden duraklamasını ve kaldığı yerden devam etmesini sağlayan tepe-yan lob oranına dayalı olarak tıkanmayı da tespit eder. MOSSE algoritması ayrıca daha yüksek bir fps'de çalışır. Olumlu yönlere eklemek için, uygulanması da çok kolaydır, diğer karmaşık izleyiciler kadar doğru ve çok daha hızlıdır. Ancak performans ölçeğinde derin öğrenmeye dayalı algortimaların gerisinde kalıyor[3].</p>
 
 <p><b>Yapılan Uygulama Sonucu :</b> Yapılan uygulamada FPS oranı 68 civarında belirlenmiştir. Diğer tüm algoritmalara kıyasla daha hızlı bir şekilde çalışmıştır. Takip edilen nesnenin önüne başka nesneler çıksa da buna dayanıklıdır. Takibi sonuna kadar başarılı bir şekilde sürdürüyor.</p>
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/mosse.png?raw=true"></img>
+<br></br>
 
 <p><b>CSRT TAKİP ALGORİTMASI : </b>Kanal ve Uzamsal Güvenilirlik (DCF-CSR) ile Ayrımcı Korelasyon Filtresinde, takip için çerçeveden seçilen bölgenin bir kısmına filtre desteğini ayarlamak için uzamsal güvenilirlik haritasını kullanıyoruz. Bu, seçilen bölgenin genişletilmesini ve yerelleştirilmesini ve dikdörtgen olmayan bölgelerin veya nesnelerin daha iyi izlenmesini sağlar. Yalnızca 2 standart özellik kullanır (HoG'ler ve Colornames). Aynı zamanda nispeten daha düşük bir fps'de çalışır, ancak nesne izleme için daha yüksek doğruluk sağlar[3].</p>
 
